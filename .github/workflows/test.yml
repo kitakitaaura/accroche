@@ -1,0 +1,20 @@
+name: test
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Build skill zip
+        run: |
+          chmod +x scripts/install_skill.sh
+          ./scripts/install_skill.sh
+      - name: Run unit tests
+        run: python3 -m unittest discover -s tests -v
