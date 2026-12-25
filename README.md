@@ -1,5 +1,7 @@
 # accroche
 
+![accroche banner](assets/banner.gif)
+
 most people stop reading after the first sentence.
 
 if a piece opens with "ever since i was young" or "in today's fast-paced world", the reader is already gone. admissions readers skim past it, professors tune out, investors hit archive, and viewers swipe to the next video. good writing starts with something real and specific before the reader loses interest.
