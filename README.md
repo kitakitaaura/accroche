@@ -16,6 +16,20 @@ if a piece opens with "ever since i was young" or "in today's fast-paced world",
 
 ---
 
+## before and after
+
+same topic, same length (35 vs 36 words), run through `hook_lint.py`:
+
+**before (`kill`, 0/100)**
+> ever since i was young, i have been passionate about astronomy and space science. it wasn't just a hobby, it was a transformative journey that opened my eyes to the hidden world of radio waves.
+
+caught by `hook_lint.py`: `CLICHE_CHILDHOOD`, `CLICHE_EPIPHANY`, `AI_ANTITHESIS`, `AI_LEXICON` (`transformative`, `hidden world`).
+
+**after (`pass`, 100/100)**
+> i spent three months soldering a 20 mhz dipole antenna out of copper plumbing pipe just to hear radio storms on jupiter. for the first eleven weeks, all i recorded was my neighbor's garage door opener.
+
+zero flags, 10 concrete anchors.
+
 ## install
 
 one command for cursor, codex, antigravity, claude code, and more:
